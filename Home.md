@@ -13,5 +13,4 @@
 - [Репозиторий проекта](Репозиторий-проекта)
 
 ## Ссылки
-- [GitHub Pages (сайт команды)](https://fpmi-tpmp2026.github.io/tpmp-gr13b-lab4-dt2team/)
-- [Репозиторий с кодом](https://github.com/ignatmuray/tpmp-lab4-code)
+- [Репозиторий с кодом](https://github.com/ignatmurav/tpmp-lab4-code)
